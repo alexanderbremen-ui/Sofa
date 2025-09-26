@@ -1,0 +1,17 @@
+<!DOCTYPE html><html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Напоминание 💊</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="flex items-center justify-center min-h-screen bg-gradient-to-br from-pink-200 to-purple-300">
+  <div class="bg-white shadow-xl rounded-2xl p-8 max-w-sm text-center">
+    <h1 class="text-2xl font-bold mb-4">Доброе утро, любимая ☀️</h1>
+    <p class="text-lg mb-6">Твой маленький фарма-хомячок 🐹 напоминает:<br>
+    не забудь принять свою важную таблеточку 💊</p>
+    <button class="mt-4 px-6 py-3 bg-pink-500 text-white font-semibold rounded-xl shadow hover:bg-pink-600 transition">✅ Выпила!</button>
+    <p class="mt-6 text-sm text-gray-500">Ты самая заботливая 💕</p>
+  </div>
+</body>
+</html>
